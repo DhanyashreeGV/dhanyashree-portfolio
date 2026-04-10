@@ -1,20 +1,26 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🌐 Dhanyashree Portfolio
 
-# Run and deploy your AI Studio app
+A modern and responsive personal portfolio website built using React, TypeScript, Vite, and Tailwind CSS.
 
-This contains everything you need to run your app locally.
+## 🚀 Features
+- Responsive modern UI
+- AI/ML focused project showcase
+- Certifications and achievements section
+- Internship-ready portfolio layout
+- GitHub and LinkedIn integration
+- Contact and resume request section
 
-View your app in AI Studio: https://ai.studio/apps/285de72d-082c-463b-abed-e67bae938ddd
+## 🛠 Tech Stack
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
+- Lucide Icons
 
-## Run Locally
+## 📂 Run Locally
+Clone the project and install dependencies:
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+npm run dev
